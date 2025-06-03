@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **java, nodejs, PHP and Golang**
 
-- 📫 How to reach me **me@felipecastro.dev**
+- 📫 How to reach me **engfelipecastro@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
