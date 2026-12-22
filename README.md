@@ -1,8 +1,8 @@
 # Hi, I’m Felipe Castro 👋
 
-Software engineer at [Memed](https://memed.com.br/) based in São Paulo, Brazil.
+Backend engineer at [Memed](https://memed.com.br/) based in São Paulo, Brazil.
 
-I work on backend systems with Go, Java, Node.js and PHP. Outside of work, I’m building [Wave](https://github.com/felipecastro009/wave), a native Android player where the album artwork sets the tone for the entire interface.
+I have eight years of experience in backend development. I work with Java, Node.js, Go and PHP. Outside of work, I’m building [Wave](https://github.com/felipecastro009/wave), a native Android player where the album artwork sets the tone for the entire interface.
 
 [LinkedIn](https://www.linkedin.com/in/felipe-castro-baa7a7127/) · [Email](mailto:engfelipecastro@gmail.com)
 
