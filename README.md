@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=lipejp&label=Profile%20views&color=0e75b6&style=flat" alt="lipejp" /> </p>
 
-- 🔭 I’m currently working in RPE on [RPE Valida](https://www.rpe.tech)
+- 🔭 I’m currently working in MEMED on [Delta Force](https://memed.com.br/)
 
 - 🌱 I’m currently learning **Devops, Clean Code and Project Architecture**
 
