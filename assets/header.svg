@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 194" width="960" height="194">
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#0a1529"/><stop offset="1" stop-color="#10374a"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#71deea" opacity=".23"/></pattern>
+  </defs>
+  <rect width="960" height="194" rx="18" fill="url(#bg)"/>
+  <rect x="520" width="440" height="194" rx="18" fill="url(#dots)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="48" y="94" font-size="60" font-weight="700" letter-spacing="-2" fill="#f6fbff">Felipe Castro</text>
+    <text x="51" y="138" font-size="19" font-weight="bold" letter-spacing="4" fill="#62e9ce">BACKEND ENGINEER</text>
+  </g>
+  <g fill="none" stroke="#63decf" stroke-width="3">
+    <path d="M590 97H740Q760 97 760 77V57Q760 37 780 37H899M740 97H899M740 97Q760 97 760 117V137Q760 157 780 157H899"/>
+    <g fill="#10374a"><circle cx="590" cy="97" r="8"/><circle cx="899" cy="37" r="8"/><circle cx="899" cy="97" r="8"/><circle cx="899" cy="157" r="8"/></g>
+    <rect x="652" y="70" width="54" height="54" rx="12" fill="#10374a"/>
+    <path d="M668 88l10 9-10 9m14 0h10"/>
+  </g>
+</svg>
